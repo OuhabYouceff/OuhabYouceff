@@ -128,7 +128,7 @@ const youcef = {
 
 ## 🎮 When I'm not coding
 
-I'm probably playing **Resident Evil**, **The Last of Us**, **Tomb Raider** or **Mario**.
+I'm probably playing **iRacing**.
 
 <div align="center">
 
