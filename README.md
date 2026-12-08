@@ -146,11 +146,9 @@ You're ❌. Click an empty square, then hit **Create**. The AI answers in about 
 
 </div>
 
-## 🕹️ Survive my contribution graph
+## 🎮 When I'm not coding
 
-Every column is one week of my commits: busy weeks build tall ruins with coins on top, and the empty weeks are full of zombies. It rebuilds itself every day.
-
-<img src="https://raw.githubusercontent.com/OuhabYouceff/OuhabYouceff/output/level.svg" alt="A pixel explorer with a flashlight runs across my contribution graph, collecting coins and jumping over zombies" width="100%">
+I'm probably playing **Resident Evil**, **The Last of Us**, **Tomb Raider** or **Mario**.
 
 <div align="center">
 
