@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=7F77DD&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Youcef+%F0%9F%91%8B;AI+engineer.+Professional+prompt+whisperer.;It+works+on+my+machine.+Ship+it.;Currently+arguing+with+an+LLM+about+dates;Beat+my+AI+at+tic-tac-toe+below+%F0%9F%91%87" alt="Hi, I'm Youcef" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=7F77DD&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Youcef+%F0%9F%91%8B;AI+engineer.+Professional+prompt+whisperer.;It+works+on+my+machine.+Ship+it.;Currently+arguing+with+an+LLM+about+dates" alt="Hi, I'm Youcef" />
 
 [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/youcef-ouhab/)
 [![Portfolio](assets/badges/portfolio.svg)](https://www.youcef-ouhab.com)
@@ -18,26 +18,6 @@ const youcef = {
   askMeAbout: ["AI agents", "voice bots", "why the CI is red"],
 };
 ```
-
-## 🎮 Beat my AI at tic-tac-toe
-
-Nobody has won yet. Your turn.
-
-<!-- TTT:START -->
-<div align="center">
-
-<table>
-<tr><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C1&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">1️⃣</a></td><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C2&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">2️⃣</a></td><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C3&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">3️⃣</a></td></tr>
-<tr><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C4&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">4️⃣</a></td><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C5&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">5️⃣</a></td><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C6&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">6️⃣</a></td></tr>
-<tr><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C7&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">7️⃣</a></td><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C8&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">8️⃣</a></td><td align="center" width="60" height="60"><a href="https://github.com/OuhabYouceff/OuhabYouceff/issues/new?title=ttt%7Cmove%7C9&body=Just%20click%20%2A%2ACreate%2A%2A%20%F0%9F%91%87%20My%20AI%20replies%20in%20about%2030%20seconds%2C%20then%20refresh%20the%20profile.">9️⃣</a></td></tr>
-</table>
-
-**🧑 Humans 0 · 🤖 My AI 0 · 🤝 Draws 0**
-
-You're ❌. Click an empty square, then hit **Create**. The AI answers in about 30 seconds.
-
-</div>
-<!-- TTT:END -->
 
 ## 🛠️ Things I build with (and sometimes break)
 
