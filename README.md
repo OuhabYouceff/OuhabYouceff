@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=7F77DD&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Youcef+%F0%9F%91%8B;AI+engineer.+Professional+prompt+whisperer.;It+works+on+my+machine.+Ship+it.;Currently+arguing+with+an+LLM+about+dates" alt="Hi, I'm Youcef" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=7F77DD&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Youcef+%F0%9F%91%8B;AI+engineer.+Professional+prompt+whisperer.;Currently+arguing+with+an+LLM+.+.+." alt="Hi, I'm Youcef" />
 
 [![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/youcef-ouhab/)
 [![Portfolio](assets/badges/portfolio.svg)](https://www.youcef-ouhab.com)
