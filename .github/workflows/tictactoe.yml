@@ -1,0 +1,53 @@
+name: Tic-tac-toe
+
+# Someone clicks a square on the profile, which opens an issue titled
+# "ttt|move|<1-9>". This plays the move, lets the AI answer, updates the
+# README, replies on the issue and closes it.
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Play the move
+        env:
+          # Passed as environment variables, never pasted into the script,
+          # so a crafted issue title can't run commands.
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_FILE: ${{ runner.temp }}/comment.md
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Two people can play at the same time: if the push loses the race,
+          # start again from the latest board so the move is checked again.
+          saved=false
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 game/ttt.py
+            if git diff --quiet; then saved=true; break; fi
+            git commit -qam "tic-tac-toe: move from issue #${ISSUE_NUMBER}"
+            if git push -q origin HEAD:main; then saved=true; break; fi
+            sleep $((attempt * 3))
+          done
+
+          if [ "$saved" != true ]; then
+            echo "Too many people playing at once 😅 Try again in a minute." > "$COMMENT_FILE"
+          fi
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$COMMENT_FILE"
+          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY"
