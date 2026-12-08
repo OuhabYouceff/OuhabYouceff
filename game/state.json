@@ -4,18 +4,25 @@
     "",
     "",
     "",
+    "X",
     "",
-    "",
-    "",
+    "O",
     "",
     ""
   ],
-  "players": [],
+  "players": [
+    "OuhabYouceff"
+  ],
   "score": {
     "humans": 0,
     "ai": 0,
     "draws": 0
   },
-  "recent": [],
+  "recent": [
+    {
+      "who": "OuhabYouceff",
+      "cell": 5
+    }
+  ],
   "last_game": null
 }
